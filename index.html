@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LBX Garage</title>
+<meta name="claude:search" content="LBX Garage — двомовний (українська та англійська) фан-сайт про електромотоцикл Sur-Ron Light Bee X: ціни в Україні та США, характеристики 2025 і 2026, порівняння з Talaria, Ultra Bee та E-Ride Pro, готові збірки, етапи прокачки, каталог деталей, графік обслуговування і поради, де купити. Є калькулятор прокачки з сумою в доларах і гривнях. Темно-синій сайт з помаранчевим акцентом і намальованим ендуро-байком.">
+<meta name="description" content="LBX Garage — усе про Sur-Ron Light Bee X та Ultra Bee: ціни в Україні, характеристики, порівняння, прокачка, калькулятор деталей, обслуговування і 3D-модель.">
+<meta property="og:title" content="LBX Garage — Sur-Ron LBX та Ultra Bee">
+<meta property="og:description" content="Ціни, прокачка, калькулятор деталей, обслуговування і 3D для Sur-Ron Light Bee X та Ultra Bee.">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f6f8,#0a1520);--card:light-dark(#fff,#122333);--ink:light-dark(#0e1a26,#e8eef4);--mute:light-dark(#566472,#9fb0c0);--deep:#0d2b45;--acc:#ff5a1f;--line:light-dark(#dbe2e8,#1f3447);--bar:light-dark(#0d2b45,#3f7fb3)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Russo One",Inter,sans-serif;font-weight:400;line-height:1.05;margin:0 0 .4em}
+h2{font-size:clamp(28px,4.5vw,42px)}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}
+section{padding:64px 0}section.alt{background:var(--card);border-block:1px solid var(--line)}
+a{color:inherit}.lead{max-width:44em}
+html:not([lang=en]) .en,html[lang=en] .uk{display:none!important}
+html:not([data-bike=ub]) .ub,html[data-bike=ub] .lbx{display:none!important}
+.bk{display:flex;gap:4px;background:#ffffff1a;border-radius:22px;padding:3px;flex:none}.bk button{font:700 14px Inter;min-height:38px;padding:0 14px;border-radius:19px;border:0;background:transparent;color:#fff;cursor:pointer}.bk button[aria-pressed=true]{background:var(--acc)}.bk button:focus-visible{outline:3px solid #fff}
+.scroll{overflow-x:auto}html{scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff;border-bottom:3px solid var(--acc)}
+nav .w{display:flex;gap:20px;align-items:center;height:58px}
+nav b{font-family:"Russo One";font-size:20px;font-weight:400;flex:none}
+nav b i{color:var(--acc);font-style:normal}
+nav .scroll{display:flex;gap:18px;white-space:nowrap;flex:1}
+nav .scroll a{flex:none;text-decoration:none;opacity:.85;padding:10px 0}
+nav .scroll a:hover{opacity:1;color:var(--acc)}
+#lang{flex:none;font:700 14px Inter;min-height:40px;min-width:64px;border-radius:20px;border:2px solid var(--acc);background:transparent;color:#fff;cursor:pointer}
+#lang:focus-visible{outline:3px solid #fff;outline-offset:2px}
+</style>
+<nav><div class="w"><b>LBX <i>Garage</i></b><div class="scroll">
+<a href="#ciny"><span class="uk">Ціни</span><span class="en">Prices</span></a>
+<a href="#tth"><span class="uk">Характеристики</span><span class="en">Specs</span></a>
+<a href="#v3d">3D</a>
+<a href="#vs"><span class="uk">Порівняння</span><span class="en">Compare</span></a>
+<a href="#zbirky"><span class="uk">Збірки</span><span class="en">Builds</span></a>
+<a href="#prokachka"><span class="uk">Прокачка</span><span class="en">Upgrades</span></a>
+<a href="#detali"><span class="uk">Деталі й калькулятор</span><span class="en">Parts & calculator</span></a>
+<a href="#servis"><span class="uk">Обслуговування</span><span class="en">Maintenance</span></a>
+<a href="#kupyty"><span class="uk">Де купити</span><span class="en">Where to buy</span></a>
+<a href="#foto"><span class="uk">Фото</span><span class="en">Photos</span></a>
+</div><div class="bk" id="bk" role="group" aria-label="Bike"><button type="button" data-b="lbx">LBX</button><button type="button" data-b="ub">Ultra Bee</button></div><button type="button" id="lang" aria-label="Мова / Language">EN</button></div></nav>
+
+<style>
+.hero{background:var(--deep);color:#fff;padding:48px 0 56px;overflow:hidden}
+.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(36px,6vw,58px)}
+.hero h1 em{color:var(--acc);font-style:normal}
+.hero p{color:#c8d6e3;max-width:34em}
+.facts{display:flex;flex-wrap:wrap;gap:24px;margin-top:24px}
+.facts div{font-family:"Russo One";font-size:30px;line-height:1}
+.facts small{display:block;font:13px Inter;color:#9fb6cc;margin-top:6px}
+.hero svg{width:100%;height:auto}
+@media(max-width:820px){.hero .w{grid-template-columns:1fr}}
+</style>
+<header class="hero"><div class="w">
+<div>
+<div class="lbx">
+<h1><span class="uk">Sur-Ron Light Bee X: <em>ціни, прокачка</em> і все про обслуговування</span><span class="en">Sur-Ron Light Bee X: <em>prices, upgrades</em> and maintenance</span></h1>
+<p class="uk">LBX Garage зібрав усе про легкий електро-ендуро: скільки коштує в Україні, чим він кращий або гірший за конкурентів, готові збірки, деталі з цінами, калькулятор прокачки та де безпечно купити.</p>
+<p class="en">LBX Garage collects everything about the light electric enduro: what it costs in Ukraine, how it stacks up against rivals, ready-made builds, parts with prices, an upgrade calculator and where to buy safely.</p>
+<div class="facts">
+<div>202 000 ₴<small><span class="uk">новий 2025 в Києві</span><span class="en">new 2025 in Kyiv</span></small></div>
+<div>10 kW<small><span class="uk">пік, модель 2026</span><span class="en">peak, 2026 model</span></small></div>
+<div>80 km/h<small><span class="uk">макс. швидкість 2026</span><span class="en">top speed 2026</span></small></div>
+</div>
+</div>
+<div class="ub">
+<h1><span class="uk">Sur-Ron Ultra Bee: <em>ціни, прокачка</em> і все про обслуговування</span><span class="en">Sur-Ron Ultra Bee: <em>prices, upgrades</em> and maintenance</span></h1>
+<p class="uk">Ultra Bee — «старший брат» LBX: більший, важчий і майже вдвічі потужніший. Тут ціни, різниця між звичайною версією і HP, деталі для прокачки та справжня 3D-модель.</p>
+<p class="en">The Ultra Bee is the LBX's "big brother": bigger, heavier and nearly twice as powerful. Here are prices, the standard vs HP differences, upgrade parts and a real 3D model.</p>
+<div class="facts">
+<div>≈ 330 000 ₴<small><span class="uk">HP 2026, під замовлення в Києві</span><span class="en">HP 2026, to order in Kyiv</span></small></div>
+<div>21 kW<small><span class="uk">пік, версія HP</span><span class="en">peak, HP version</span></small></div>
+<div>95 km/h<small><span class="uk">макс. швидкість HP</span><span class="en">top speed HP</span></small></div>
+</div>
+</div>
+</div>
+<svg viewBox="0 0 640 380" role="img" aria-label="Electric enduro bike illustration">
+<defs><radialGradient id="gl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff5a1f" stop-opacity=".35"/><stop offset="1" stop-color="#ff5a1f" stop-opacity="0"/></radialGradient></defs>
+<circle cx="330" cy="200" r="190" fill="url(#gl)"/>
+<path d="M0 330 Q160 300 320 322 T640 312 V380 H0Z" fill="#081d30"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="140" cy="262" r="66" stroke="#1a1f26" stroke-width="18"/><circle cx="140" cy="262" r="66" stroke="#3a4552" stroke-width="3" stroke-dasharray="6 7"/>
+<circle cx="500" cy="262" r="70" stroke="#1a1f26" stroke-width="18"/><circle cx="500" cy="262" r="70" stroke="#3a4552" stroke-width="3" stroke-dasharray="6 7"/>
+<circle cx="140" cy="262" r="10" fill="#c9d3dc" stroke="none"/><circle cx="500" cy="262" r="10" fill="#c9d3dc" stroke="none"/>
+<path d="M140 262 L262 220" stroke="#c9d3dc" stroke-width="12"/>
+<path d="M500 262 L452 110" stroke="#d4a017" stroke-width="13"/>
+<path d="M452 110 L436 72 M420 74 L470 64" stroke="#c9d3dc" stroke-width="7"/>
+<path d="M240 140 L440 118 L392 228 L262 220Z" stroke="#c9d3dc" stroke-width="9" fill="#24303c"/>
+<rect x="282" y="148" width="104" height="58" rx="8" fill="#ff5a1f" stroke="none"/>
+<path d="M300 165 h66 M300 180 h50" stroke="#fff" stroke-width="5"/>
+<path d="M160 150 Q220 130 300 128 L300 142 Q230 146 170 166Z" fill="#11161c" stroke="none"/>
+<path d="M150 182 Q200 150 248 150" stroke="#ff5a1f" stroke-width="11"/>
+<circle cx="290" cy="238" r="22" fill="#3a4552" stroke="#c9d3dc" stroke-width="4"/>
+<path d="M462 96 l38 -8 l4 14 l-36 8z" fill="#ff5a1f" stroke="none"/>
+<path d="M520 190 Q560 170 590 196" stroke="#ff5a1f" stroke-width="8"/>
+</g>
+</svg>
+</div></header>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.alt .card{background:var(--bg)}
+.card .p{font-family:"Russo One";font-size:30px;color:var(--acc);line-height:1.1;margin:4px 0}
+.card .g{color:var(--mute);font-size:14px}
+.note{color:var(--mute);font-size:14px;margin-top:16px}
+.bars{margin-top:28px;display:grid;gap:10px}
+.bar{display:grid;grid-template-columns:minmax(0,14em) minmax(0,1fr) 6.5em;gap:12px;align-items:center;font-size:15px}
+.bar i{display:block;height:18px;background:var(--bar);border-radius:4px}
+.bar i.a{background:var(--acc)}
+.bar b{text-align:right}
+@media(max-width:600px){.bar{grid-template-columns:1fr 6em}.bar span{grid-column:1/-1}}
+</style>
+<section id="ciny"><div class="w">
+<div class="lbx">
+<h2><span class="uk">Скільки коштує Sur-Ron LBX</span><span class="en">How much a Sur-Ron LBX costs</span></h2>
+<p class="lead uk">У Києві є офіційний дилер, тому новий байк можна купити тут з гарантією. Вживані продають на OLX і AUTO.RIA, нові 2026 року поки здебільшого під замовлення.</p>
+<p class="lead en">Kyiv has an official dealer, so you can buy a new bike locally with a warranty. Used bikes are sold on OLX and AUTO.RIA; new 2026 bikes are mostly made to order for now.</p>
+<div class="grid">
+<div class="card"><div class="g"><span class="uk">Новий 2025, офіційний дилер у Києві</span><span class="en">New 2025, official dealer in Kyiv</span></div><div class="p">202 – 207 тис. ₴</div><div class="g"><span class="uk">≈ $4 400–4 500. У коробці або вже зібраний, гарантія 6 місяців. Модель 2026 (10 кВт) — під замовлення.</span><span class="en">≈ $4,400–4,500. Boxed or assembled, 6-month warranty. The 2026 model (10 kW) is made to order.</span></div></div>
+<div class="card"><div class="g"><span class="uk">Новий 2026, США</span><span class="en">New 2026, USA</span></div><div class="p">$4 700 – 6 400</div><div class="g"><span class="uk">Дилерська ціна від $4 700, в оголошеннях ≈ $5 500 у середньому. Плюс доставка і розмитнення.</span><span class="en">Dealer price from $4,700, ≈ $5,500 average in listings. Plus shipping and customs.</span></div></div>
+<div class="card"><div class="g"><span class="uk">Вживаний в Україні</span><span class="en">Used in Ukraine</span></div><div class="p">$3 650 – 4 300</div><div class="g"><span class="uk">≈ 163 000 – 193 000 ₴. LBX 2025 з тюнінгом на OLX ≈ 162 700 ₴, LBX 2023 на AUTO.RIA $3 800.</span><span class="en">≈ UAH 163,000–193,000. A tuned 2025 LBX on OLX ≈ UAH 162,700, a 2023 LBX on AUTO.RIA $3,800.</span></div></div>
+</div>
+</div>
+<div class="ub">
+<h2><span class="uk">Скільки коштує Sur-Ron Ultra Bee</span><span class="en">How much a Sur-Ron Ultra Bee costs</span></h2>
+<p class="lead uk">Ultra Bee в Україні трапляється рідше за LBX: нові здебільшого під замовлення, вживаних небагато.</p>
+<p class="lead en">The Ultra Bee is rarer in Ukraine than the LBX: new ones are mostly made to order, and there are few used ones.</p>
+<div class="grid">
+<div class="card"><div class="g"><span class="uk">Новий HP 2026 (24,5 кВт), Київ</span><span class="en">New HP 2026 (24.5 kW), Kyiv</span></div><div class="p">≈ 330 000 ₴</div><div class="g"><span class="uk">≈ $7 400. Під замовлення, оголошення на OLX. Офіційний дилер SUR-RON UKRAINE теж має його в каталозі.</span><span class="en">≈ $7,400. To order, OLX listing. The official dealer SUR-RON UKRAINE also lists it.</span></div></div>
+<div class="card"><div class="g"><span class="uk">Новий 2026, за кордоном</span><span class="en">New 2026, abroad</span></div><div class="p">$5 900 – 6 400</div><div class="g"><span class="uk">США: від $5 900, HP SW — $6 399. Німеччина: від €7 490. Плюс доставка і розмитнення.</span><span class="en">USA: from $5,900, HP SW $6,399. Germany: from €7,490. Plus shipping and customs.</span></div></div>
+<div class="card"><div class="g"><span class="uk">Вживаний в Україні</span><span class="en">Used in Ukraine</span></div><div class="p">≈ $6 500</div><div class="g"><span class="uk">≈ 291 000 ₴. Ultra Bee Black Edition 2024 з пробігом 2 тис. км на AUTO.RIA.</span><span class="en">≈ UAH 291,000. Ultra Bee Black Edition 2024 with 2,000 km on AUTO.RIA.</span></div></div>
+</div>
+</div>
+<div class="bars" id="pbars"></div>
+<p class="note"><span class="uk">Курс ≈ 44,5 ₴/$ (орієнтовно). Ціни на грудень 2026 з сайтів дилерів і відкритих оголошень, можуть змінитися.</span><span class="en">Rate ≈ UAH 44.5/$ (approximate). Prices as of December 2026 from dealer sites and public listings; they may change.</span></p>
+</div></section>
+
+<style>
+.tt{width:100%;border-collapse:collapse;background:var(--card);border-radius:14px;overflow:hidden}
+.alt .tt{background:var(--bg)}
+.tt th,.tt td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+.tt thead th{background:var(--deep);color:#fff;font-weight:600}
+.tt td.n{color:var(--acc);font-weight:700}
+</style>
+<section id="tth" class="alt"><div class="w">
+<h2 class="lbx"><span class="uk">Характеристики: 2025 проти 2026</span><span class="en">Specs: 2025 vs 2026</span></h2>
+<h2 class="ub"><span class="uk">Характеристики: звичайний проти HP</span><span class="en">Specs: standard vs HP</span></h2>
+<p class="lead ub"><span class="uk">Звичайний Ultra Bee (12,5 кВт) — спокійніший і з більшим запасом ходу. HP — майже вдвічі потужніший, з більшою батареєю і режимом Turbo.</span><span class="en">The standard Ultra Bee (12.5 kW) is calmer with more range. The HP has nearly twice the power, a bigger battery and a Turbo mode.</span></p>
+<p class="lead uk lbx">У 2026 році LBX сильно оновили: 72-вольтова батарея, більше потужності і електроніка на CAN-шині. Тому деталі для прокачки треба підбирати під свій рік.</p>
+<p class="lead en lbx">The LBX got a big update for 2026: a 72 V battery, more power and CAN bus electronics. That's why upgrade parts must match your model year.</p>
+<table class="tt stack"><thead><tr><th id="h0">Параметр</th><th id="h1">LBX 2025</th><th id="h2">LBX 2026</th></tr></thead><tbody id="ttb"></tbody></table>
+</div></section>
+
+<style>
+.v3{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(0,1fr);gap:24px;align-items:start}
+.stage{position:relative;aspect-ratio:16/11;min-height:320px;border-radius:16px;overflow:hidden;background:radial-gradient(circle at 50% 40%,#1b3e60,#0a1a2b 70%);touch-action:none}
+.stage canvas{display:block;width:100%;height:100%;cursor:grab}
+.stage canvas:active{cursor:grabbing}
+.hint{position:absolute;left:14px;bottom:12px;color:#c8d6e3;font-size:13px;pointer-events:none}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.tools button,.prt button{font:600 15px Inter;min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.tools button[aria-pressed=true],.prt button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff}
+.tools button:focus-visible,.prt button:focus-visible,.sw:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.sws{display:flex;gap:10px;align-items:center;margin-top:14px;flex-wrap:wrap}
+.sw{width:44px;height:44px;border-radius:50%;border:3px solid var(--line);cursor:pointer}
+.sw[aria-pressed=true]{border-color:var(--acc)}
+.prt{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.info{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--acc);border-radius:12px;padding:18px}
+.info h3{font-size:22px}
+@media(max-width:860px){.v3{grid-template-columns:1fr}}
+</style>
+<section id="v3d"><div class="w">
+<h2><span class="uk">3D: роздивись байк</span><span class="en">3D: explore the bike</span></h2>
+<div class="lbx">
+<p class="lead uk">Крути модель мишкою або пальцем, а колесом чи двома пальцями наближай. Натисни на деталь, і побачиш, що це і як її прокачати. Модель спрощена і показує, де що стоїть.</p>
+<p class="lead en">Drag to spin the model, scroll or pinch to zoom. Tap a part to see what it is and how to upgrade it. The model is simplified to show where everything sits.</p>
+<div class="v3">
+<div>
+<div class="stage" id="stage"><canvas id="cv" aria-label="3D model"></canvas><div style="position:absolute;left:14px;top:12px;color:#fff;font:400 16px 'Russo One';background:#0d2b45cc;padding:6px 12px;border-radius:8px;border-left:4px solid #ff5a1f;pointer-events:none">Sur-Ron LBX 2026 · 10 kW · 72 V · 295 Nm</div><div class="hint"><span class="uk">Тягни, щоб крутити · колесо — зум</span><span class="en">Drag to rotate · scroll to zoom</span></div></div>
+<div class="tools" id="tools">
+<button type="button" data-v="side"><span class="uk">Збоку</span><span class="en">Side</span></button>
+<button type="button" data-v="front"><span class="uk">Спереду</span><span class="en">Front</span></button>
+<button type="button" data-v="top"><span class="uk">Зверху</span><span class="en">Top</span></button>
+<button type="button" data-v="free"><span class="uk">3/4</span><span class="en">3/4</span></button>
+<button type="button" id="spin" aria-pressed="true"><span class="uk">Автоповорот</span><span class="en">Auto-spin</span></button>
+<button type="button" id="roll" aria-pressed="false"><span class="uk">Крутити колеса</span><span class="en">Spin wheels</span></button>
+</div>
+</div>
+<div>
+<div class="sws" id="sws"><b><span class="uk">Колір рами:</span><span class="en">Frame colour:</span></b></div>
+<div class="prt" id="prt"></div>
+<div class="info" id="info"></div>
+</div>
+</div>
+</div>
+<div class="ub">
+<p class="lead uk">Справжня детальна 3D-модель Ultra Bee: крути мишкою або пальцем і наближай. Модель сіра, без кольорів, бо такою її зробив автор.</p>
+<p class="lead en">A real detailed 3D model of the Ultra Bee: drag to spin and zoom. It is grey with no colours, as its author made it.</p>
+<div class="stage" style="aspect-ratio:16/9;background:radial-gradient(circle at 50% 40%,#1b3e60,#0a1a2b 70%)"><div id="ubfb" style="position:absolute;inset:0;display:grid;place-items:center;text-align:center;color:#fff;padding:24px"><div><svg viewBox="0 0 64 64" width="72" height="72" fill="none" stroke="#ff5a1f" stroke-width="3" stroke-linejoin="round"><path d="M32 6 56 19v26L32 58 8 45V19Z"/><path d="M8 19l24 13 24-13M32 32v26"/></svg><h3 style="font-size:26px;margin:12px 0 6px"><span class="uk">3D-модель Ultra Bee</span><span class="en">Ultra Bee 3D model</span></h3><p style="color:#c8d6e3;max-width:30em;margin:0 auto 16px"><span class="uk">Тут модель не вбудовується, але на опублікованому сайті вона відкриється прямо на сторінці. Зараз її можна подивитися на Sketchfab.</span><span class="en">The model can't be embedded here, but on the published site it opens right on the page. For now, view it on Sketchfab.</span></p><a class="btn" style="display:inline-flex;align-items:center;text-decoration:none;background:#ff5a1f" href="https://sketchfab.com/3d-models/surron-ultra-bee-e86521c11b614338bbaa67aa62aa86b7"><span class="uk">Відкрити 3D на Sketchfab</span><span class="en">Open 3D on Sketchfab</span></a></div></div><iframe id="ubf" hidden title="Surron Ultra bee — 3D model" data-src="https://sketchfab.com/models/e86521c11b614338bbaa67aa62aa86b7/embed?autostart=1&amp;ui_theme=dark&amp;ui_infos=0&amp;ui_watermark_link=0" style="position:absolute;inset:0;width:100%;height:100%;border:0" allow="autoplay; fullscreen; xr-spatial-tracking" allowfullscreen></iframe></div>
+<p class="note"><span class="uk">3D-модель: </span><span class="en">3D model: </span><a href="https://sketchfab.com/3d-models/surron-ultra-bee-e86521c11b614338bbaa67aa62aa86b7">Surron Ultra bee</a><span class="uk"> від </span><span class="en"> by </span>Onehalfamzing<span class="uk">, Sketchfab. Якщо модель не з'явилась, відкрий її за посиланням.</span><span class="en">, Sketchfab. If it doesn't show, open it via the link.</span></p>
+</div>
+</div></section>
+
+<style>
+.cmp{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px;margin-top:28px}
+.cmp h3{font-size:20px}
+</style>
+<section id="vs"><div class="w">
+<h2><span class="uk">LBX проти конкурентів</span><span class="en">LBX vs rivals</span></h2>
+<p class="lead uk">Головні суперники — Talaria Sting R MX4, «старший брат» Sur-Ron Ultra Bee і E-Ride Pro SS 3.0. LBX найлегший у компанії, але не найпотужніший.</p>
+<p class="lead en">The main rivals are the Talaria Sting R MX4, Sur-Ron's own "big brother" Ultra Bee, and the E-Ride Pro SS 3.0. The LBX is the lightest of the group, but not the most powerful.</p>
+<div class="scroll"><table class="tt stack"><thead><tr id="vsh"></tr></thead><tbody id="vsb"></tbody></table></div>
+<div class="cmp">
+<div><h3><span class="uk">Пікова потужність, кВт</span><span class="en">Peak power, kW</span></h3><div class="bars" id="vsp"></div></div>
+<div><h3><span class="uk">Вага, кг (менше = легше в лісі)</span><span class="en">Weight, kg (less = easier on trails)</span></h3><div class="bars" id="vsw"></div></div>
+</div>
+<p class="note"><span class="uk">Ціни — стартові в США (Ultra Bee — у Німеччині). «—» означає, що надійних даних не знайшли.</span><span class="en">Prices are US starting prices (Ultra Bee — Germany). "—" means no reliable data was found.</span></p>
+</div></section>
+
+<style>
+.builds{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.bld{display:flex;flex-direction:column;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:22px;border-top:6px solid var(--acc)}
+.bld h3{font-size:24px}
+.bld ul{padding-left:1.1em;margin:.6em 0 1em;flex:1}
+.bld .sum{font-family:"Russo One";font-size:28px;color:var(--acc)}
+.btn{font:600 15px Inter;min-height:44px;padding:0 18px;border-radius:22px;border:0;background:var(--deep);color:#fff;cursor:pointer;margin-top:12px}
+.btn:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+</style>
+<section id="zbirky" class="alt"><div class="w">
+<h2><span class="uk">Готові збірки</span><span class="en">Ready-made builds</span></h2>
+<p class="lead uk">Три перевірені варіанти під різну їзду. Натисни «У калькулятор», і всі деталі збірки відмітяться в розділі деталей.</p>
+<p class="lead en">Three proven setups for different riding. Press "To calculator" and all the build's parts get ticked below.</p>
+<div class="builds" id="builds"></div>
+</div></section>
+
+<style>
+.st{display:grid;gap:16px}
+.stg{display:grid;grid-template-columns:5em minmax(0,1fr) auto;gap:18px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.stg .num{font-family:"Russo One";font-size:40px;line-height:1;color:var(--acc)}
+.stg h3{font-size:22px}
+.stg ul{margin:.3em 0 0;padding-left:1.1em}
+.stg .sum{font-family:"Russo One";font-size:22px;white-space:nowrap;text-align:right}
+.stg .sum small{display:block;font:13px Inter;color:var(--mute)}
+@media(max-width:700px){.stg{grid-template-columns:1fr}.stg .sum{text-align:left}}
+</style>
+<section id="prokachka"><div class="w">
+<h2><span class="uk">Прокачка по етапах</span><span class="en">Upgrades step by step</span></h2>
+<p class="lead uk">Порядок важливий: спочатку зручність і безпека, потім підвіска й гальма, а вже потім потужність. Потужний байк зі стоковими гальмами — погана ідея.</p>
+<p class="lead en">Order matters: comfort and safety first, then suspension and brakes, and only then power. A powerful bike on stock brakes is a bad idea.</p>
+<div class="st" id="stages"></div>
+</div></section>
+
+<style>
+.flt{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+.flt button{font:600 15px Inter;min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.flt button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff}
+.flt button:focus-visible,.ck:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.tag{display:inline-block;font-size:13px;padding:2px 8px;border-radius:10px;background:var(--bg);color:var(--mute);white-space:nowrap}
+.kal{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:24px;align-items:start}
+.kl{display:grid;gap:8px}
+.kl label{display:grid;grid-template-columns:22px minmax(0,1fr) auto auto;gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;min-height:56px;cursor:pointer}
+.kl label:has(input:checked){border-color:var(--acc)}
+.kl .nm b{display:block}.kl .nm small{color:var(--mute);font-size:14px}
+.kl .pr{text-align:right;font-weight:700;white-space:nowrap}.kl .pr small{display:block;font-weight:400;color:var(--mute);font-size:13px}
+.ck{width:22px;height:22px;accent-color:var(--acc)}
+.tot{position:sticky;top:76px;background:var(--deep);color:#fff;border-radius:14px;padding:24px}
+.tot .big{font-family:"Russo One";font-size:44px;line-height:1;color:var(--acc)}
+.tot .uah{font-size:20px;margin-top:6px}
+.tot ul{margin:14px 0 0;padding-left:1.1em;font-size:14px;color:#c8d6e3;max-height:40vh;overflow:auto}
+.tot .btn{background:#fff;color:var(--deep)}
+@media(max-width:800px){.kal{grid-template-columns:1fr}.tot{position:sticky;top:auto;bottom:0;padding:14px 18px;z-index:4}.tot .big{font-size:30px}.tot ul{display:none}.kl label{grid-template-columns:22px minmax(0,1fr) auto}.kl .tag{display:none}}
+</style>
+<section id="detali" class="alt"><div class="w">
+<h2><span class="uk">Деталі та калькулятор прокачки</span><span class="en">Parts and upgrade calculator</span></h2>
+<p class="lead uk">Вибери категорію, наприклад «Гальма», і побачиш тільки гальма. Відмічай деталі, і справа порахується сума. Деталі з позначкою «можна лише одну» (вилка, батарея, зірка тощо) вибираються по одній, бо на байк дві не поставиш. Вибір запам'ятовується в цьому браузері.</p>
+<p class="lead en">Pick a category, e.g. "Brakes", to see only brakes. Tick parts and the total adds up on the right. Parts marked "pick one" (fork, battery, sprocket, etc.) allow only one choice, since a bike takes only one. Your picks are remembered in this browser.</p>
+<div class="flt" id="flt"></div>
+<div class="kal" id="kalk">
+<div class="kl" id="kl"></div>
+<div class="tot" aria-live="polite"><div><span class="uk">Разом</span><span class="en">Total</span></div><div class="big" id="tUsd">$0</div><div class="uah" id="tUah">≈ 0 ₴</div><div id="tCnt" style="color:#9fb6cc;font-size:14px;margin-top:8px"></div><ul id="tList"></ul><button type="button" class="btn" id="clr"><span class="uk">Очистити</span><span class="en">Clear</span></button></div>
+</div>
+</div></section>
+
+<style>
+.svc{display:grid;gap:12px}
+.svr{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:18px;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:16px 20px}
+.svr b{font-family:"Russo One";font-weight:400;font-size:20px;color:var(--acc)}
+.svr ul{margin:0;padding-left:1.1em}
+.warn{margin-top:20px;background:var(--deep);color:#fff;border-radius:12px;padding:18px 20px}
+.warn b{color:var(--acc)}
+@media(max-width:640px){.svr{grid-template-columns:1fr;gap:6px}}
+</style>
+<section id="servis" class="alt"><div class="w">
+<h2><span class="uk">Обслуговування: що і коли</span><span class="en">Maintenance: what and when</span></h2>
+<p class="lead uk">Орієнтовний графік за пробігом. Якщо їздиш по багнюці, піску чи стрибаєш, перевіряй частіше. Точні інтервали для свого року дивись у мануалі.</p>
+<p class="lead en">A rough schedule by distance. If you ride mud, sand or jump a lot, check more often. See your model-year manual for exact intervals.</p>
+<div class="svc" id="svc"></div>
+<div class="warn"><span class="uk"><b>Увага до гальмівної рідини.</b> На Light Bee з 2024 року (версія 3C) стоїть інша гальмівна система на рідині DOT, а на старіших — мінеральне масло. Їх не можна змішувати і деталі не взаємозамінні.</span><span class="en"><b>Mind the brake fluid.</b> Light Bees from 2024 (3C version) use a different brake system with DOT fluid, while older ones use mineral oil. Never mix them; the parts aren't interchangeable.</span></div>
+</div></section>
+
+<style>
+.buy{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:16px}
+.buy .card h3{font-size:20px}
+.chk{margin-top:32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:10px 28px;padding:0;list-style:none}
+.chk li{padding:10px 0 10px 34px;border-bottom:1px solid var(--line);position:relative}
+.chk li::before{content:"";position:absolute;left:0;top:12px;width:20px;height:20px;border:2px solid var(--acc);border-radius:5px}
+</style>
+<section id="kupyty"><div class="w">
+<h2><span class="uk">Де купити в Україні</span><span class="en">Where to buy in Ukraine</span></h2>
+<div class="buy">
+<div class="card"><h3><span class="uk">Офіційний дилер</span><span class="en">Official dealer</span></h3><p><b>SUR-RON UKRAINE</b>, <span class="uk">Київ, вул. Старонаводницька, 4</span><span class="en">Kyiv, 4 Staronavodnytska St.</span><br>+380 50 695 52 99<br><a href="https://www.sur-ron.kiev.ua/uk">sur-ron.kiev.ua</a></p><p class="g" style="color:var(--mute);font-size:14px"><span class="uk">Нові байки, запчастини, тюнінг. Гарантія 6 міс., доставка Новою Поштою.</span><span class="en">New bikes, spares, tuning. 6-month warranty, Nova Poshta delivery.</span></p></div>
+<div class="card"><h3>OLX</h3><p><span class="uk">Найбільше оголошень: нові LBX 2025 від ≈ 190 000 ₴, вживані з тюнінгом дешевше, а також окремі запчастини.</span><span class="en">The most listings: new 2025 LBX from ≈ UAH 190,000, cheaper used ones with mods, plus separate parts.</span></p><a href="https://www.olx.ua/uk/transport/moto/elektromotosykly/q-surron%20x/">olx.ua</a></div>
+<div class="card"><h3>AUTO.RIA</h3><p><span class="uk">Менше оголошень, але часто з перевіреною історією. LBX 2023 з пробігом 2 тис. км — $3 800.</span><span class="en">Fewer listings, often with known history. A 2023 LBX with 2,000 km — $3,800.</span></p><a href="https://auto.ria.com/uk/car/sur-ron/">auto.ria.com</a></div>
+<div class="card"><h3><span class="uk">Пригін з ЄС</span><span class="en">Import from the EU</span></h3><p><span class="uk">На mobile.de вживані Light Bee бувають від ≈ €4 300. Врахуй доставку, розмитнення і те, що гарантії не буде.</span><span class="en">Used Light Bees on mobile.de start around €4,300. Factor in shipping, customs and no warranty.</span></p><a href="https://www.mobile.de/ru/motorcycle/sur-ron">mobile.de</a></div>
+</div>
+<h3 style="margin-top:40px;font-size:24px"><span class="uk">Чекліст при купівлі вживаного</span><span class="en">Used bike checklist</span></h3>
+<ul class="chk" id="chk"></ul>
+</div></section>
+
+<style>
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
+.ph{aspect-ratio:4/3;border-radius:14px;border:2px dashed var(--line);display:grid;place-items:center;text-align:center;color:var(--mute);background:var(--bg);padding:20px}
+.ph svg{width:56px;height:56px;margin:0 auto 8px;display:block}
+</style>
+<section id="foto" class="alt"><div class="w">
+<h2><span class="uk">Фото з гаража</span><span class="en">Garage photos</span></h2>
+<p class="lead uk">Тут будуть фото байків і прокачки.</p>
+<p class="lead en">Bike and build photos will go here.</p>
+<div class="gal" id="gal"></div>
+</div></section>
+
+<style>
+.tips{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px}
+.tips div{border-top:4px solid var(--acc);background:var(--card);padding:18px;border-radius:0 0 12px 12px}
+.tips h3{font-size:19px}
+footer{background:var(--deep);color:#c8d6e3;padding:32px 0;font-size:14px}
+footer b{font-family:"Russo One";font-weight:400;color:#fff;font-size:18px}
+</style>
+<section id="porady"><div class="w">
+<h2><span class="uk">Важливо перед прокачкою</span><span class="en">Before you upgrade</span></h2>
+<div class="tips" id="tips"></div>
+</div></section>
+
+<footer><div class="w">
+<p><b>LBX Garage</b></p>
+<p class="uk">Неофіційний фан-сайт про Sur-Ron Light Bee X. Ціни орієнтовні, на грудень 2026: SUR-RON UKRAINE, OLX, AUTO.RIA, mobile.de, дилери в США (National Powersports, Charged Cycle Works, REV Rides, Chi Battery Systems, Darwin EV, surron.ca), Motorcycle News, 1000PS, RiderGuide, Amp'd Bros. Курс ≈ 44,5 ₴ за $1.</p>
+<p class="en">Unofficial fan site about the Sur-Ron Light Bee X. Approximate prices as of December 2026: SUR-RON UKRAINE, OLX, AUTO.RIA, mobile.de, US dealers (National Powersports, Charged Cycle Works, REV Rides, Chi Battery Systems, Darwin EV, surron.ca), Motorcycle News, 1000PS, RiderGuide, Amp'd Bros. Rate ≈ UAH 44.5 per $1.</p>
+</div></footer>
+
+<script>
+{
+const R=44.5;let lang='uk';
+try{if(localStorage.getItem('lbx-lang')==='en')lang='en'}catch(e){}
+const L=x=>Array.isArray(x)?x[lang==='en'?1:0]:x;
+const usd=v=>'$'+v.toLocaleString('en-US');
+const uah=v=>Math.round(v*R).toLocaleString(lang==='en'?'en-US':'uk-UA')+' ₴';
+const $=id=>document.getElementById(id);
+
+const prices_l=[[['Новий 2026, США (макс.)','New 2026, USA (max)'],6399],[['Новий 2026, США (від)','New 2026, USA (from)'],4700],[['Новий 2025, дилер у Києві','New 2025, Kyiv dealer'],4540,1],[['Вживаний 2025, Україна','Used 2025, Ukraine'],4300],[['Вживаний 2023, Україна','Used 2023, Ukraine'],3800]];
+
+const tt_l=[[['Мотор (пікова потужність)','Motor (peak power)'],['8 кВт','8 kW'],['10 кВт','10 kW']],[['Момент на колесі','Wheel torque'],['≈ 266 Нм','≈ 266 Nm'],['295 Нм','295 Nm']],[['Батарея','Battery'],['60 В 40 А·год (Samsung 50S)','60 V 40 Ah (Samsung 50S)'],['72 В 35 А·год, 2,5 кВт·год','72 V 35 Ah, 2.5 kWh']],[['Макс. швидкість','Top speed'],['75 км/год','75 km/h'],['80 км/год','80 km/h']],[['Запас ходу','Range'],['до 75 км (на 40 км/год)','up to 75 km (at 40 km/h)'],['≈ 75 км','≈ 75 km']],[['Розгін 0–50 км/год','0–50 km/h'],['2,7 с','2.7 s'],['швидше, ніж у 2025','quicker than 2025']],[['Вага','Weight'],['≈ 57 кг','≈ 57 kg'],['≈ 59 кг','≈ 59 kg']],[['Електроніка','Electronics'],['звичайна проводка','conventional wiring'],['CAN-шина, контроль віллі (2 рівні)','CAN bus, 2-level wheelie control']],[['Заміна батареї','Battery swap'],['знімна','removable'],['швидка, ≈ 10 с','quick-swap, ≈ 10 s']]];
+
+const V=[
+{n:'Sur-Ron LBX 2026',p:'$4 700',kw:10,kg:59,v:['72 В 35 А·год','72 V 35 Ah'],s:['80 км/год','80 km/h'],r:['≈ 75 км','≈ 75 km'],me:1},
+{n:'Talaria Sting R MX4',p:'$3 799',kw:null,kg:66,v:['60 В 45 А·год','60 V 45 Ah'],s:'—',r:['до 120 км','up to 120 km']},
+{n:'Sur-Ron Ultra Bee',p:'€7 490',kw:12.5,kg:88,v:['74 В','74 V'],s:['90 км/год','90 km/h'],r:['до 140 км','up to 140 km']},
+{n:'E-Ride Pro SS 3.0',p:'$4 999',kw:15.8,kg:76,v:['72 В 50 А·год','72 V 50 Ah'],s:['100 км/год','100 km/h'],r:['≈ 103 км','≈ 103 km']}
+];
+
+const P_l=[
+{id:'grips',n:['Ручки Tusk Dual Compound','Tusk Dual Compound grips'],d:['Краще тримають руку, дешевий апгрейд','Better grip, a cheap upgrade'],c:'ctl',p:9},
+{id:'guards',n:['Захист рук Warp9','Warp9 handguards'],d:['Захищає руки і важелі при падінні','Protects hands and levers in a crash'],c:'prot',p:61},
+{id:'bars',g:'bar',n:['Кермо Warp9 з підйомом','Warp9 riser bars'],d:['Вища, зручніша посадка стоячи','Taller, comfier standing position'],c:'ctl',p:95},
+{id:'renthal',g:'bar',n:['Кермо Renthal FatBar 28,6 мм','Renthal FatBar 28.6 mm'],d:['Міцне товсте кермо','Strong oversize bar'],c:'ctl',p:166},
+{id:'bracef',g:'peg',n:['Підсилювач підніжок Sur-Ron (оригінал)','Sur-Ron footpeg brace (OEM)'],d:['Підніжки не гнуться після стрибків','Pegs stop bending after jumps'],c:'frame',p:45},
+{id:'brace',g:'peg',n:['Підніжки + підсилювач EBMX','EBMX pegs + brace'],d:['Ширші підніжки, жорсткіша рама','Wider pegs, stiffer frame'],c:'frame',p:150},
+{id:'k270',g:'tyre',n:['Шина Kenda K270 (dual sport)','Kenda K270 tyre (dual sport)'],d:['40% бруд / 60% асфальт','40% dirt / 60% road'],c:'wheel',p:81},
+{id:'smt',g:'tyre',n:['Шина CST 90/80-17 супермото','CST 90/80-17 supermoto tyre'],d:['Краще тримає асфальт','Better grip on tarmac'],c:'wheel',p:168},
+{id:'w21',g:'fw',n:['Переднє колесо 21″','21″ front wheel'],d:['Краще котиться по ямах і корінню','Rolls over holes and roots better'],c:'wheel',p:250},
+{id:'w19',g:'fw',n:['Переднє колесо 19″ Charged','Charged 19″ front wheel'],d:['Компроміс між 21″ і стоком','Middle ground between 21″ and stock'],c:'wheel',p:369},
+{id:'chain',n:['Ланцюг замість ременя (первинний привід)','Primary chain conversion (replaces belt)'],d:['Надійніше при більшій потужності','More reliable with extra power'],c:'drive',p:100},
+{id:'fork1',g:'fork',n:['Вилка FastAce ALX13RC 2.0','FastAce ALX13RC 2.0 fork'],d:['Найпопулярніша заміна стокової вилки','The most popular stock fork swap'],c:'susp',p:599},
+{id:'fork2',g:'fork',n:['Вилка FastAce AHX12RV Gravitee','FastAce AHX12RV Gravitee fork'],d:['Довший хід, для стрибків','Longer travel, for jumps'],c:'susp',p:749},
+{id:'fork3',g:'fork',n:['Вилка EXT Ferro','EXT Ferro fork'],d:['Топ-підвіска для серйозного бездоріжжя','Top suspension for serious off-road'],c:'susp',p:1595},
+{id:'clamp',n:['Траверси Warp9 під FastAce','Warp9 triple clamp for FastAce'],d:['Правильна геометрія під нову вилку','Right geometry for the new fork'],c:'susp',p:439},
+{id:'rotor',n:['Гальмівні диски EBMX 250 мм','EBMX 250 mm brake rotors'],d:['Більші диски = сильніше гальмування','Bigger rotors = stronger braking'],c:'brake',p:149},
+{id:'magura',n:['Гальма Magura Gustav PRO E-Moto','Magura Gustav PRO E-Moto brakes'],d:['Сильні гальма під потужний байк','Strong brakes for a powerful bike'],c:'brake',p:519},
+{id:'light',n:['Фара Baja Designs Squadron','Baja Designs Squadron headlight'],d:['Яскраве світло вночі','Bright light at night'],c:'light',p:210},
+{id:'ebmx',n:['Контролер EBMX X-9000 V3 (комплект)','EBMX X-9000 V3 controller (kit)'],d:['Головний апгрейд потужності, налаштування з телефона','The main power upgrade, tune from your phone'],c:'pow',p:1199},
+{id:'chi38',g:'bat',n:['Батарея Chi Gladiator 72 Compact 38 А·год','Chi Gladiator 72 Compact 38 Ah battery'],d:['72 В, стає на штатне місце','72 V, fits the stock bay'],c:'bat',p:1800},
+{id:'nex50',g:'bat',n:['Батарея Nexbat 72 В 50 А·год','Nexbat 72 V 50 Ah battery'],d:['Більше запасу ходу, Samsung 50S','More range, Samsung 50S'],c:'bat',p:2190},
+{id:'chi51',g:'bat',n:['Батарея Chi Gladiator 72 Max 51 А·год','Chi Gladiator 72 Max 51 Ah battery'],d:['Великий запас ходу і потужність','Big range and power'],c:'bat',p:2575},
+{id:'motor',n:['Мотор Sur-Ron (оригінал, збірка)','Sur-Ron motor assembly (OEM)'],d:['Заміна стокового мотора','Stock motor replacement'],c:'oem',p:1250},
+{id:'diag',n:['Діагностичний кабель Sur-Ron','Sur-Ron diagnostic cable'],d:['Читати помилки байка','Read the bike\'s error codes'],c:'oem',p:20},
+{id:'seal',n:['Сальник вилки DNM (оригінал)','DNM fork seal (OEM)'],d:['Ремонт стокової вилки','Stock fork repair'],c:'oem',p:51}
+];
+const C={all:['Усі','All'],ctl:['Керування','Controls'],prot:['Захист','Protection'],frame:['Рама','Frame'],wheel:['Колеса','Wheels'],drive:['Привід','Drivetrain'],susp:['Підвіска','Suspension'],brake:['Гальма','Brakes'],light:['Світло','Lighting'],pow:['Потужність','Power'],bat:['Батарея','Battery'],oem:['Оригінал','OEM']};
+let by={};
+const sum=ids=>ids.reduce((a,id)=>a+by[id].p,0);
+
+const B_l=[
+{t:['Для міста','City'],d:['Асфальт, швидкі поїздки по місту і на пари, їзда в темряві.','Tarmac, quick city trips and riding to class, night riding.'],ids:['smt','light','grips','guards','bracef']},
+{t:['Для лісу','Trail'],d:['Коріння, ями, бруд. Головне — підвіска, колесо 21″ і захист.','Roots, holes, mud. Suspension, a 21″ wheel and protection matter most.'],ids:['fork1','w21','k270','guards','bars','brace','rotor','chain']},
+{t:['Максимум','Max power'],d:['Повна прокачка: контролер, батарея 72 В, вилка, гальма.','Full build: controller, 72 V battery, fork, brakes.'],ids:['ebmx','chi38','fork2','clamp','magura','rotor','chain','renthal','brace','guards']}
+];
+const S_l=[
+{t:['Зручність і захист','Comfort and protection'],d:['Дешево і одразу відчутно','Cheap and instantly noticeable'],ids:['grips','guards','bars','bracef','k270']},
+{t:['Підвіска і гальма','Suspension and brakes'],d:['Щоб байк тримав дорогу і зупинявся','So the bike holds the line and stops'],ids:['fork1','rotor','magura','chain']},
+{t:['Потужність','Power'],d:['Новий контролер на стокову батарею','New controller on the stock battery'],ids:['ebmx']},
+{t:['Батарея 72 В','72 V battery'],d:['Максимум сили і запасу ходу (для старих LBX — разом з контролером)','Max power and range (on older LBX — together with the controller)'],ids:['chi38']}
+];
+const prices_u=[[['Новий HP 2026, Київ (під замовлення)','New HP 2026, Kyiv (to order)'],7416,1],[['Вживаний 2024, Україна','Used 2024, Ukraine'],6500],[['Новий HP SW, США','New HP SW, USA'],6399],[['Новий 2026, США (від)','New 2026, USA (from)'],5900]];
+const tt_u=[[['Пікова потужність','Peak power'],['12,5 кВт','12.5 kW'],['21 кВт (18 кВт + Turbo)','21 kW (18 kW + Turbo)']],[['Момент на колесі','Wheel torque'],['440 Нм','440 Nm'],['511 Нм','511 Nm']],[['Батарея','Battery'],['74 В 55 А·год, 4,07 кВт·год','74 V 55 Ah, 4.07 kWh'],['74 В 60 А·год, 4,44 кВт·год','74 V 60 Ah, 4.44 kWh']],[['Макс. швидкість','Top speed'],['90 км/год','90 km/h'],['95 км/год','95 km/h']],[['Запас ходу','Range'],['до 140 км (на 40 км/год)','up to 140 km (at 40 km/h)'],['до 140 км (на 40 км/год)','up to 140 km (at 40 km/h)']],[['Вага','Weight'],['85 кг (кросова версія)','85 kg (MX version)'],['≈ 88 кг','≈ 88 kg']],[['Висота сидіння','Seat height'],['910 мм','910 mm'],['910 мм','910 mm']],[['Колеса','Wheels'],['19″ спереду, 18–19″ ззаду','19″ front, 18–19″ rear'],['19″ спереду, 18–19″ ззаду','19″ front, 18–19″ rear']],[['Режими','Modes'],['Sport, Daily, Eco, задній хід','Sport, Daily, Eco, reverse'],['+ Turbo','+ Turbo']]];
+const P_u=[
+{id:'u_grips',n:['Ручки Tusk Dual Compound (універсальні)','Tusk Dual Compound grips (universal)'],d:['Краще тримають руку','Better grip'],c:'ctl',p:9},
+{id:'u_guards',n:['Захист рук Warp9 (універсальний)','Warp9 handguards (universal)'],d:['Захищає руки і важелі при падінні','Protects hands and levers in a crash'],c:'prot',p:61},
+{id:'u_renthal',n:['Кермо Renthal FatBar 28,6 мм','Renthal FatBar 28.6 mm'],d:['Міцне товсте кермо','Strong oversize bar'],c:'ctl',p:166},
+{id:'u_ebmx',n:['Контролер EBMX X-9000 V3 для Ultra Bee (комплект)','EBMX X-9000 V3 for Ultra Bee (kit)'],d:['До 50 кВт, налаштування з телефона','Up to 50 kW, tune from your phone'],c:'pow',p:1346},
+{id:'u_f43',n:['Вилка Sirris F43 для Ultra Bee','Sirris F43 fork for Ultra Bee'],d:['Топова вилка для стрибків і ендуро','Top fork for jumps and enduro'],c:'susp',g:'fork',p:2250},
+{id:'u_r46',n:['Амортизатор Sirris R46 для Ultra Bee','Sirris R46 shock for Ultra Bee'],d:['Задня підвіска під агресивну їзду','Rear suspension for hard riding'],c:'susp',g:'shock',p:1000},
+{id:'u_link',n:['Тяга підвіски Heavy Hitter','Heavy Hitter linkage'],d:['Змінює характер задньої підвіски','Changes how the rear suspension feels'],c:'susp',p:110},
+{id:'u_s53',n:['Задня зірка KKE 53T (алюміній)','KKE 53T rear sprocket (aluminium)'],d:['Більше тяги на розгоні','More pull off the line'],c:'drive',g:'spr',p:103},
+{id:'u_s52',n:['Задня зірка EBMX 52T','EBMX 52T rear sprocket'],d:['Трохи більше тяги, ніж сток','A bit more pull than stock'],c:'drive',g:'spr',p:60},
+{id:'u_f13',n:['Передня зірка 13T (оригінал)','13T front sprocket (OEM)'],d:['Заміна зношеної зірки','Replace a worn sprocket'],c:'drive',p:30},
+{id:'u_pads',n:['Гальмівні колодки Ultra Bee','Ultra Bee brake pads'],d:['Комплект на заміну','Replacement set'],c:'brake',p:30},
+{id:'u_lever',n:['Гальмівний важіль Tusk','Tusk brake lever'],d:['Запасний або міцніший важіль','Spare or stronger lever'],c:'brake',p:13},
+{id:'u_cap',n:['Кришка бічна батареї (оригінал)','Left battery cap cover (OEM)'],d:['Заміна зламаної кришки','Replace a broken cover'],c:'oem',p:19},
+{id:'u_port',n:['Заглушка порту зарядки (оригінал)','Charge port cap (OEM)'],d:['Захищає роз\'єм від бруду','Keeps dirt out of the port'],c:'oem',p:5}
+];
+const B_u=[
+{t:['Для міста','City'],d:['Зручність і захист для щоденних поїздок.','Comfort and protection for daily rides.'],ids:['u_grips','u_guards','u_renthal','u_pads']},
+{t:['Для лісу','Trail'],d:['Задня підвіска, тяга і захист для бездоріжжя.','Rear suspension, gearing and protection for off-road.'],ids:['u_link','u_r46','u_s52','u_guards','u_pads']},
+{t:['Максимум','Max power'],d:['Контролер, топова підвіска, коротша передача.','Controller, top suspension, shorter gearing.'],ids:['u_ebmx','u_f43','u_r46','u_link','u_s53','u_renthal','u_guards','u_pads']}
+];
+const S_u=[
+{t:['Зручність і захист','Comfort and protection'],d:['Дешево і одразу відчутно','Cheap and instantly noticeable'],ids:['u_grips','u_guards','u_renthal']},
+{t:['Підвіска','Suspension'],d:['Ultra Bee важчий за LBX, тому підвіска дає найбільше','The Ultra Bee is heavier than the LBX, so suspension pays off most'],ids:['u_link','u_r46','u_f43']},
+{t:['Потужність','Power'],d:['Новий контролер на стокову батарею','New controller on the stock battery'],ids:['u_ebmx']},
+{t:['Передача','Gearing'],d:['Більша задня зірка = сильніший розгін, менша макс. швидкість','A bigger rear sprocket = harder launch, lower top speed'],ids:['u_s53','u_f13']}
+];
+const DATA={lbx:{prices:prices_l,mx:6399,tt:tt_l,P:P_l,B:B_l,S:S_l,h:['LBX 2025','LBX 2026']},ub:{prices:prices_u,mx:7416,tt:tt_u,P:P_u,B:B_u,S:S_u,h:['Ultra Bee','Ultra Bee HP']}};
+let bike='lbx';try{if(localStorage.getItem('lbx-bike')==='ub')bike='ub'}catch(e){}
+if(location.hash==='#ultra-bee')bike='ub';
+let prices,tt,P,B,S,MX,HH;
+const calcKey=()=>bike==='ub'?'ub-calc-v1':'lbx-calc-v1';
+function setBike(b){bike=b;({prices,tt,P,B,S}=DATA[b]);MX=DATA[b].mx;HH=DATA[b].h;by=Object.fromEntries(P.map(x=>[x.id,x]));cur='all';sel=new Set();try{sel=new Set(JSON.parse(localStorage.getItem(calcKey())||'[]'))}catch(e){}}
+
+const SV=[
+{k:['Кожна поїздка','Every ride'],i:[['Тиск і знос шин','Tyre pressure and wear'],['Гальма працюють, колодки не стерті','Brakes work, pads not worn'],['Ланцюг змащений, натяг 10–25 мм','Chain lubed, 10–25 mm slack'],['Заряд батареї, газ без люфту','Battery charge, throttle free play'],['Гвинти й спиці не розкрутилися','Bolts and spokes still tight']]},
+{k:['Кожні 100 км','Every 100 km'],i:[['Почистити й змастити ланцюг','Clean and lube the chain'],['Колодки і гальмівна рідина','Pads and brake fluid'],['Натяг спиць','Spoke tension']]},
+{k:['Кожні 500 км','Every 500 km'],i:[['Гальмівні диски','Brake rotors'],['Підтягнути ланцюг','Adjust chain tension'],['Масло вилки й амортизатора — перевірити','Check fork and shock oil']]},
+{k:['Кожні 2 000 км','Every 2,000 km'],i:[['Зірки спереду і ззаду','Front and rear sprockets'],['Первинний ремінь і шків','Primary belt and pulley'],['Усі підшипники','All bearings'],['Затяжка всіх болтів','Torque on all bolts'],['Захист маятника','Swingarm protection block']]},
+{k:['Кожні 5 000 км','Every 5,000 km'],i:[['Замінити колодки й диски, якщо стерті','Replace pads and rotors if worn'],['Ланцюг і зірки — заміна за потреби','Chain and sprockets — replace as needed'],['Замінити гальмівну рідину','Replace brake fluid'],['Обслуговування вилки й амортизатора','Fork and shock service']]},
+{k:['Зимове зберігання','Winter storage'],i:[['Тримати батарею на 60–80% заряду','Keep the battery at 60–80% charge'],['Зберігати в теплі й сухому місці','Store somewhere warm and dry'],['Раз на місяць перевіряти заряд','Check charge once a month']]}
+];
+const CH=[['Перевір VIN на рамі і чи збігається з документами','Check the frame VIN matches the papers'],['Попроси чеки і договір — LBX часто крадуть','Ask for receipts — LBX are often stolen'],['Підключи діагностичний кабель і подивись помилки','Plug in the diagnostic cable and read errors'],['Дізнайся, скільки циклів у батареї і як тримає заряд','Ask about battery cycles and how it holds charge'],['Похитай маятник і кермо — люфт = знос підшипників','Rock the swingarm and bars — play = worn bearings'],['Огляди раму і зварювання на тріщини після падінь','Inspect frame and welds for crash cracks'],['Ланцюг, зірки, ремінь — сильний знос = мінус до ціни','Chain, sprockets, belt — heavy wear lowers the price'],['Спитай, що прокачано і чи збережено стокові деталі','Ask what is modified and if stock parts come with it'],['Обов\'язково тест-драйв: газ, гальма, звуки','Always test ride: throttle, brakes, noises']];
+const T=[
+{h:['Сумісність з роком','Model-year fit'],t:['Модель 2026 уже має 72 В і CAN-шину. Багато деталей зроблено під старі LBX на 60 В, тому перевір сумісність перед покупкою контролера чи батареї.','The 2026 model already has 72 V and CAN bus. Many parts are made for older 60 V LBX, so check fit before buying a controller or battery.']},
+{h:['Батарея 72 В тягне за собою контролер','A 72 V battery needs a new controller'],t:['Для старих LBX батарея 72 В не працює зі стоковим контролером і зарядкою: потрібен новий контролер (наприклад EBMX X-9000) і зарядка на 72 В.','On older LBX a 72 V battery won\'t work with the stock controller and charger: you need a new controller (e.g. EBMX X-9000) and a 72 V charger.']},
+{h:['Спершу гальма й підвіска','Brakes and suspension first'],t:['Після прокачки байк їде помітно швидше. Без кращих гальм і вилки керувати ним важче і небезпечніше.','After upgrades the bike is much faster. Without better brakes and fork it\'s harder and riskier to control.']},
+{h:['Захист обов\'язковий','Wear protection'],t:['Шолом, черепаха, наколінники, рукавиці. На 70–80 км/год падіння без захисту закінчується травмами.','Helmet, body armour, knee pads, gloves. A crash at 70–80 km/h without gear means injuries.']},
+{h:['Правила і гарантія','Rules and warranty'],t:['Light Bee X зроблено для бездоріжжя. Прокачка зазвичай знімає гарантію. Правила їзди по дорогах уточнюй у чинних ПДР і в сервісі.','The Light Bee X is built for off-road. Modding usually voids the warranty. Check current traffic rules for road riding.']},
+{h:['Захист від крадіжки','Theft protection'],t:['LBX — популярна ціль для злодіїв. Кілька замків і GPS-трекер окупляться.','The LBX is a popular target for thieves. A few locks and a GPS tracker pay for themselves.']}
+];
+
+let cur='all',sel=new Set();
+setBike(bike);
+const bars=(rows,mx)=>rows.map(([n,v,a,t])=>`<div class="bar"><span>${n}</span><i class="${a?'a':''}" style="width:${v/mx*100}%"></i><b>${t}</b></div>`).join('');
+
+function render(){
+document.documentElement.lang=lang;
+const nm=bike==='ub'?'Sur-Ron Ultra Bee':'Sur-Ron Light Bee X';document.title=lang==='en'?'LBX Garage — '+nm+' prices & upgrades':'LBX Garage — ціни і прокачка '+nm;
+$('lang').textContent=lang==='en'?'UA':'EN';
+document.documentElement.dataset.bike=bike;
+for(const b of $('bk').children)b.setAttribute('aria-pressed',b.dataset.b===bike);
+const f=$('ubf');if(bike==='ub'&&f&&!f.src&&!/claude/i.test(location.hostname)){f.src=f.dataset.src;f.hidden=false;$('ubfb').style.display='none'}
+$('pbars').innerHTML=bars(prices.map(([n,v,a])=>[L(n),v,a,usd(v)]),MX);
+$('h1').textContent=HH[0];$('h2').textContent=HH[1];
+$('h0').textContent=L(['Параметр','Spec']);
+$('ttb').innerHTML=tt.map(r=>`<tr><td>${L(r[0])}</td><td>${L(r[1])}</td><td class="n">${L(r[2])}</td></tr>`).join('');
+$('vsh').innerHTML=[['Модель','Model'],['Ціна','Price'],['Потужність','Power'],['Вага','Weight'],['Батарея','Battery'],['Швидкість','Top speed'],['Запас ходу','Range']].map(h=>`<th>${L(h)}</th>`).join('');
+$('vsb').innerHTML=V.map(v=>`<tr><td${v.me?' class="n"':''}><b>${v.n}</b></td><td>${v.p}</td><td>${v.kw?v.kw+(lang==='en'?' kW':' кВт'):'—'}</td><td>${v.kg} ${lang==='en'?'kg':'кг'}</td><td>${L(v.v)}</td><td>${L(v.s)}</td><td>${L(v.r)}</td></tr>`).join('');
+$('vsp').innerHTML=bars(V.filter(v=>v.kw).map(v=>[v.n,v.kw,v.me,v.kw+' kW']),16);
+$('vsw').innerHTML=bars(V.map(v=>[v.n,v.kg,v.me,v.kg+' kg']),90);
+$('builds').innerHTML=B.map((b,i)=>{const s=sum(b.ids);return `<div class="bld"><h3>${L(b.t)}</h3><div>${L(b.d)}</div><ul>${b.ids.map(id=>`<li>${L(by[id].n)}</li>`).join('')}</ul><div class="sum">${usd(s)}</div><div style="color:var(--mute)">≈ ${uah(s)}</div><button type="button" class="btn" data-b="${i}">${L(['У калькулятор','To calculator'])}</button></div>`}).join('');
+$('stages').innerHTML=S.map((s,i)=>{const t=sum(s.ids);return `<div class="stg"><div class="num">${i+1}</div><div><h3>${L(s.t)}</h3><div style="color:var(--mute)">${L(s.d)}</div><ul>${s.ids.map(id=>`<li>${L(by[id].n)} — ${usd(by[id].p)}</li>`).join('')}</ul></div><div class="sum">≈ ${usd(t)}<small>${uah(t)}</small></div></div>`}).join('');
+$('flt').innerHTML=['all',...new Set(P.map(x=>x.c))].map(c=>`<button type="button" data-c="${c}" aria-pressed="${c===cur}">${L(C[c])}</button>`).join('');
+$('kl').innerHTML=P.filter(x=>cur==='all'||x.c===cur).map(x=>`<label><input type="checkbox" class="ck" value="${x.id}"><span class="nm"><b>${L(x.n)}</b><small>${L(x.d)}${x.g?' · '+L(['можна лише одну','pick one']):''}</small></span><span class="tag">${L(C[x.c])}</span><span class="pr">${usd(x.p)}<small>≈ ${uah(x.p)}</small></span></label>`).join('');
+$('svc').innerHTML=SV.map(s=>`<div class="svr"><b>${L(s.k)}</b><ul>${s.i.map(i=>`<li>${L(i)}</li>`).join('')}</ul></div>`).join('');
+$('chk').innerHTML=CH.map(c=>`<li>${L(c)}</li>`).join('');
+$('tips').innerHTML=T.map(t=>`<div><h3>${L(t.h)}</h3>${L(t.t)}</div>`).join('');
+const cam='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8h4l2-3h6l2 3h4v11H3z"/><circle cx="12" cy="13" r="4"/></svg>';
+$('gal').innerHTML=[['Байк повністю','Full bike'],['Прокачка крупним планом','Upgrade close-up'],['На трасі','On the trail']].map(g=>`<div class="ph"><div>${cam}${L(['Скоро тут фото: ','Photo coming: '])}${L(g)}</div></div>`).join('');
+tot();
+window.LBXlang=lang;document.dispatchEvent(new Event('lbxlang'));
+}
+function tot(){
+let s=0;for(const id of sel)if(by[id])s+=by[id].p;
+$('tUsd').textContent=usd(s);$('tUah').textContent='≈ '+uah(s);
+$('tCnt').textContent=sel.size?L(['Вибрано деталей: ','Parts selected: '])+sel.size:L(['Нічого не вибрано','Nothing selected']);
+for(const c of $('kl').querySelectorAll('input'))c.checked=sel.has(c.value);
+$('tList').innerHTML=[...sel].filter(id=>by[id]).map(id=>`<li>${L(by[id].n)} — ${usd(by[id].p)}</li>`).join('');
+try{localStorage.setItem(calcKey(),JSON.stringify([...sel]))}catch(e){}
+}
+$('bk').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.dataset.b===bike)return;setBike(b.dataset.b);try{localStorage.setItem('lbx-bike',bike)}catch(e){}history.replaceState(null,'',bike==='ub'?'#ultra-bee':location.pathname+location.search);render();document.dispatchEvent(new Event('lbxbike'))});
+$('lang').addEventListener('click',()=>{lang=lang==='en'?'uk':'en';try{localStorage.setItem('lbx-lang',lang)}catch(e){}render()});
+$('flt').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.c;render()});
+$('kl').addEventListener('change',e=>{const c=e.target;if(c.checked){const g=by[c.value].g;if(g)for(const x of P)if(x.g===g)sel.delete(x.id);sel.add(c.value)}else sel.delete(c.value);tot()});
+$('clr').addEventListener('click',()=>{sel.clear();tot()});
+$('builds').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;sel=new Set(B[+b.dataset.b].ids);cur='all';render();$('detali').scrollIntoView({behavior:'smooth'})});
+window.LBXfilter=c=>{cur=c;render();$('detali').scrollIntoView({behavior:'smooth'})};
+render();
+}
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+{
+const T=window.THREE,el=id=>document.getElementById(id);
+const L=x=>x[(window.LBXlang||'uk')==='en'?1:0];
+const INFO={
+battery:{n:['Батарея','Battery'],c:'bat',t:['Знімна літієва батарея в центрі рами. На 2025 — 60 В 40 А·год, на 2026 — 72 В 35 А·год. Від неї залежать запас ходу і сила.','Removable lithium battery in the middle of the frame. 2025: 60 V 40 Ah, 2026: 72 V 35 Ah. It sets range and punch.']},
+controller:{n:['Контролер','Controller'],c:'pow',t:['«Мозок» байка під сидінням: керує мотором. Заміна на EBMX X-9000 — головний апгрейд потужності.','The bike\'s "brain" under the seat that drives the motor. Swapping to an EBMX X-9000 is the main power upgrade.']},
+motor:{n:['Мотор','Motor'],c:'pow',t:['Мотор посередині рами (mid-drive): 8 кВт на 2025, 10 кВт на 2026. Крутить заднє колесо через ремінь і ланцюг.','Mid-mounted motor: 8 kW on 2025, 10 kW on 2026. Drives the rear wheel via belt and chain.']},
+fork:{n:['Вилка','Fork'],c:'susp',t:['Передня підвіска. Сток нормальний для міста, а для стрибків і лісу часто ставлять FastAce або EXT.','Front suspension. Stock is fine in town; for jumps and trails riders often fit FastAce or EXT.']},
+shock:{n:['Амортизатор','Rear shock'],c:'susp',t:['Задній амортизатор на маятнику. Налаштовується під вагу райдера.','Rear shock on the swingarm. Adjust it to the rider\'s weight.']},
+brakes:{n:['Гальма','Brakes'],c:'brake',t:['Дискові гальма спереду і ззаду. Перед прокачкою потужності варто поставити більші диски або Magura.','Disc brakes front and rear. Before adding power, fit bigger rotors or Magura brakes.']},
+wheels:{n:['Колеса','Wheels'],c:'wheel',t:['Спицьовані колеса 19″. Переднє 21″ краще в лісі, супермото-шини — на асфальті.','19″ spoked wheels. A 21″ front is better on trails; supermoto tyres on tarmac.']},
+bars:{n:['Кермо','Handlebar'],c:'ctl',t:['Широке пряме кермо. Кермо з підйомом робить їзду стоячи зручнішою.','Wide flat bar. A riser bar makes standing up more comfortable.']}
+};
+const keys=Object.keys(INFO);let pick=null;
+function texts(){
+el('prt').innerHTML=keys.map(k=>`<button type="button" data-p="${k}" aria-pressed="${k===pick}">${L(INFO[k].n)}</button>`).join('');
+if(!pick){el('info').innerHTML=`<p>${L(['Натисни на деталь на моделі або кнопку вище, щоб дізнатися, що це і як її прокачати.','Tap a part on the model or a button above to see what it is and how to upgrade it.'])}</p>`;return}
+const i=INFO[pick];
+el('info').innerHTML=`<h3>${L(i.n)}</h3><p>${L(i.t)}</p><button type="button" class="btn" id="go">${L(['Деталі для прокачки','Upgrade parts'])}</button>`;
+el('go').onclick=()=>window.LBXfilter&&window.LBXfilter(i.c);
+}
+const COLS=[['#eef1f3',['Білий','White']],['#1d2127',['Чорний','Black']],['#8a939c',['Сірий','Grey']],['#1f5fbf',['Синій','Blue']],['#ff5a1f',['Помаранчевий','Orange']]];
+function sws(){el('sws').querySelectorAll('.sw').forEach(b=>b.remove());el('sws').insertAdjacentHTML('beforeend',COLS.map(([c,n],i)=>`<button type="button" class="sw" data-c="${c}" style="background:${c}" aria-label="${L(n)}" aria-pressed="${c===plast}"></button>`).join(''))}
+let plast='#eef1f3';
+texts();sws();
+document.addEventListener('lbxlang',()=>{texts();sws()});
+if(!T){el('stage').insertAdjacentHTML('beforeend','<p style="position:absolute;inset:0;display:grid;place-items:center;color:#fff">3D не завантажилось / 3D failed to load</p>');}
+else{
+const cv=el('cv'),stage=el('stage');
+let R;try{R=new T.WebGLRenderer({canvas:cv,antialias:true,alpha:true})}catch(e){stage.insertAdjacentHTML('beforeend','<p style="position:absolute;inset:0;display:grid;place-items:center;color:#fff;padding:20px;text-align:center">WebGL недоступний у цьому браузері</p>')}
+if(R){
+R.setPixelRatio(Math.min(Math.max(devicePixelRatio,1)*1.5,2.5));R.shadowMap.enabled=true;R.shadowMap.type=T.PCFSoftShadowMap;R.outputEncoding=T.sRGBEncoding;R.toneMapping=T.ACESFilmicToneMapping;R.toneMappingExposure=1.15;R.physicallyCorrectLights=false;
+const sc=new T.Scene(),cam=new T.PerspectiveCamera(35,1.6,.05,50);
+const ctl={target:new T.Vector3(0,.6,0),autoRotate:false,th:.8,ph:1.15,r:3.6,vt:0,vp:0,
+setFrom(){const d=cam.position.clone().sub(this.target);this.r=d.length();this.ph=Math.acos(Math.min(1,Math.max(-1,d.y/this.r)));this.th=Math.atan2(d.x,d.z);this.vt=this.vp=0},
+update(){if(this.autoRotate)this.th+=.006;this.th+=this.vt;this.ph=Math.min(1.55,Math.max(.08,this.ph+this.vp));this.vt*=.88;this.vp*=.88;this.r=Math.min(6,Math.max(1.2,this.r));
+const s=Math.sin(this.ph);cam.position.set(this.target.x+this.r*s*Math.sin(this.th),this.target.y+this.r*Math.cos(this.ph),this.target.z+this.r*s*Math.cos(this.th));cam.lookAt(this.target)}};
+const pts=new Map();let pinch=0;
+cv.addEventListener('pointerdown',e=>{cv.setPointerCapture(e.pointerId);pts.set(e.pointerId,[e.clientX,e.clientY]);if(pts.size===2){const[a,b]=[...pts.values()];pinch=Math.hypot(a[0]-b[0],a[1]-b[1])}});
+cv.addEventListener('pointermove',e=>{if(!pts.has(e.pointerId))return;const o=pts.get(e.pointerId);
+if(pts.size===1){ctl.vt=-(e.clientX-o[0])*.008;ctl.vp=-(e.clientY-o[1])*.006;ctl.autoRotate=false;el('spin').setAttribute('aria-pressed',false)}
+pts.set(e.pointerId,[e.clientX,e.clientY]);
+if(pts.size===2){const[a,b]=[...pts.values()],d=Math.hypot(a[0]-b[0],a[1]-b[1]);if(pinch)ctl.r*=pinch/d;pinch=d}});
+const up=e=>{pts.delete(e.pointerId);pinch=0};cv.addEventListener('pointerup',up);cv.addEventListener('pointercancel',up);
+cv.addEventListener('wheel',e=>{e.preventDefault();ctl.r*=1+Math.sign(e.deltaY)*.1},{passive:false});
+ctl.autoRotate=!matchMedia('(prefers-reduced-motion:reduce)').matches;ctl.autoRotateSpeed=1.2;
+el('spin').setAttribute('aria-pressed',ctl.autoRotate);
+{const es=new T.Scene();es.add(new T.Mesh(new T.BoxGeometry(12,12,12),new T.MeshBasicMaterial({color:0x1a2633,side:T.BackSide})));
+const pan=(w,h,pos,k,c=[1,1,1])=>{const m=new T.Mesh(new T.PlaneGeometry(w,h),new T.MeshBasicMaterial({color:new T.Color(c[0]*k,c[1]*k,c[2]*k),side:T.DoubleSide}));m.position.set(...pos);m.lookAt(0,0,0);es.add(m)};
+pan(7,2.5,[0,5.5,0],7);pan(3,4,[5.5,1.5,2.5],5);pan(3,4,[-5.5,1.8,-2],3,[1,.75,.6]);pan(6,1.2,[0,1.2,5.8],3.5);pan(2,5,[-2,1.5,5.5],2,[.7,.85,1]);
+const pm=new T.PMREMGenerator(R);sc.environment=pm.fromScene(es,.02).texture;pm.dispose()}
+sc.add(new T.HemisphereLight(0xdfe9ff,0x223344,.25));
+const sun=new T.DirectionalLight(0xffffff,1.6);sun.position.set(1.5,4,2.5);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);Object.assign(sun.shadow.camera,{left:-1.6,right:1.6,top:1.6,bottom:-1.6,near:.5,far:10});sun.shadow.bias=-.0004;sun.shadow.radius=6;sc.add(sun);
+const rim=new T.DirectionalLight(0xffb48a,.7);rim.position.set(-3,2,-2);sc.add(rim);
+const gnd=new T.Mesh(new T.CircleGeometry(2.6,96),new T.MeshStandardMaterial({color:new T.Color(0x071320).convertSRGBToLinear(),roughness:.75,metalness:0,envMapIntensity:.08}));gnd.rotation.x=-Math.PI/2;gnd.receiveShadow=true;sc.add(gnd);
+const V=(x,y,z)=>new T.Vector3(x,y,z);
+const M=(c,o={})=>{const m=new T.MeshPhysicalMaterial(Object.assign({color:c,roughness:.5,metalness:.3},o));m.color.convertSRGBToLinear();return m};
+const mats={},parts={};keys.forEach(k=>parts[k]=[]);
+const add=(m,p)=>{m.castShadow=true;sc.add(m);if(p){parts[p].push(m);m.userData.p=p}return m};
+const pm=p=>mats[p]||(mats[p]={});
+function tube(a,b,r,mat,p){const A=V(...a),B=V(...b),d=B.clone().sub(A);const m=new T.Mesh(new T.CylinderGeometry(r,r,d.length(),28),mat);m.position.copy(A).add(B).multiplyScalar(.5);m.quaternion.setFromUnitVectors(V(0,1,0),d.normalize());return add(m,p)}
+function box(w,h,d,pos,mat,p,rz=0){const m=new T.Mesh(new T.BoxGeometry(w,h,d),mat);m.position.set(...pos);m.rotation.z=rz;return add(m,p)}
+const alu=M(0xb5bec6,{metalness:1,roughness:.28}),blk=M(0x1b1b1c,{roughness:.88,metalness:0}),gold=M(0xd49a2a,{metalness:1,roughness:.22});
+const plastic=M(plast,{roughness:.45,metalness:.1});
+const own=(p,base)=>{const m=base.clone();m.userData.base=m.color.getHex();(mats[p]||(mats[p]=[])).push(m);return m};
+const wheels=[];
+const panels=[];
+const frM=M(plast,{metalness:.05,roughness:.32,clearcoat:1,clearcoatRoughness:.06});panels.push(frM);
+const pblk=M(0x141518,{roughness:.42,metalness:0,clearcoat:.6,clearcoatRoughness:.2}),silver=M(0xd7dde2,{metalness:1,roughness:.18}),goldC=M(0xd2a03a,{metalness:1,roughness:.3}),bronze=M(0xb07a2a,{metalness:1,roughness:.25}),blue=M(0x2f7fd6,{metalness:.8,roughness:.3});
+function rpath(P,pts,r){const n=pts.length;const pt=i=>new T.Vector2(...pts[(i+n)%n]);let first;for(let i=0;i<n;i++){const c=pt(i),a=pt(i-1),b=pt(i+1);const da=a.clone().sub(c),db=b.clone().sub(c);const ra=Math.min(r,da.length()/2),rb=Math.min(r,db.length()/2);const p1=c.clone().add(da.normalize().multiplyScalar(ra)),p2=c.clone().add(db.normalize().multiplyScalar(rb));if(i===0){P.moveTo(p1.x,p1.y);first=p1}else P.lineTo(p1.x,p1.y);P.quadraticCurveTo(c.x,c.y,p2.x,p2.y)}P.lineTo(first.x,first.y);return P}
+function ext(pts,depth,mat,z,p,bev=.006,rr=.035){const sh=rpath(new T.Shape(),pts,rr);const g=new T.ExtrudeGeometry(sh,{depth,curveSegments:14,bevelEnabled:bev>0,bevelSize:bev,bevelThickness:bev,bevelSegments:5});g.computeVertexNormals();g.translate(0,0,-depth/2);const m=new T.Mesh(g,mat);m.position.z=z;return add(m,p)}
+function plate(outer,hole,depth,mat,z){const sh=rpath(new T.Shape(),outer,.05);sh.holes.push(rpath(new T.Path(),hole,.04));const g=new T.ExtrudeGeometry(sh,{depth,curveSegments:16,bevelEnabled:true,bevelSize:.012,bevelThickness:.012,bevelSegments:6});g.translate(0,0,-depth/2);const m=new T.Mesh(g,mat);m.position.z=z;return add(m)}
+const cyl=(r,h,pos,mat,pp)=>{const c=new T.Mesh(new T.CylinderGeometry(r,r,h,32),mat);c.rotation.x=Math.PI/2;c.position.set(...pos);return add(c,pp)};
+const AY=.315,FX=.645,RX=-.645;
+function wheel(x){const g=new T.Group();g.position.set(x,AY,0);const wm=own('wheels',blk),rm=own('wheels',M(0x1b1e22,{metalness:.6,roughness:.35})),sm=own('wheels',silver);
+const tyre=new T.Mesh(new T.TorusGeometry(.255,.058,28,120),wm);g.add(tyre);
+for(let i=0;i<52;i++){const a=i/52*Math.PI*2;for(const z of[-.032,.032]){if((i%2)!==(z>0?1:0))continue;const k=new T.Mesh(new T.CylinderGeometry(.015,.017,.022,10),wm);k.position.set(Math.cos(a)*.316,Math.sin(a)*.316,z);k.rotation.z=a-Math.PI/2;g.add(k)}const c=new T.Mesh(new T.CylinderGeometry(.013,.015,.018,10),wm);c.position.set(Math.cos(a+.06)*.313,Math.sin(a+.06)*.313,0);c.rotation.z=a-Math.PI/2;g.add(c)}
+g.add(new T.Mesh(new T.TorusGeometry(.2,.014,12,120),rm));
+for(let i=0;i<36;i++){const a=i/36*Math.PI*2,sp=new T.Mesh(new T.CylinderGeometry(.0022,.0022,.17,4),sm);sp.position.set(Math.cos(a)*.112,Math.sin(a)*.112,(i%2?.022:-.022));sp.rotation.z=a+Math.PI/2;g.add(sp)}
+const hub=new T.Mesh(new T.CylinderGeometry(.04,.04,.14,20),sm);hub.rotation.x=Math.PI/2;g.add(hub);
+g.children.forEach(c=>{c.castShadow=true;c.userData.p='wheels';parts.wheels.push(c)});sc.add(g);wheels.push(g);
+const dm=own('brakes',M(0xc9d3dc,{metalness:1,roughness:.22}));const disc=new T.Mesh(new T.CylinderGeometry(.1,.1,.006,48),dm);disc.rotation.x=Math.PI/2;disc.position.set(x,AY,-.08);add(disc,'brakes');
+const ring=new T.Mesh(new T.TorusGeometry(.068,.006,8,48),dm);ring.position.set(x,AY,-.08);add(ring,'brakes');
+for(let i=0;i<6;i++){const a=i/6*Math.PI*2;const h=new T.Mesh(new T.CylinderGeometry(.012,.012,.008,12),M(0x2b2f35));h.rotation.x=Math.PI/2;h.position.set(x+Math.cos(a)*.085,AY+Math.sin(a)*.085,-.081);add(h,'brakes')}
+return g}
+wheel(RX);wheel(FX);
+box(.065,.055,.04,[FX+.05,AY+.085,-.095],own('brakes',blue),'brakes',.5);
+box(.065,.055,.04,[RX+.07,AY+.08,-.095],own('brakes',blue),'brakes',-.5);
+/* fork (raked like the photo): black lower, bronze/gold upper, black top */
+const FT=[.30,1.02],fp=t=>[FX+(FT[0]-FX)*t,AY+(FT[1]-AY)*t];const FA=.455;
+const fk=own('fork',bronze),fkb=own('fork',M(0x1b1e22,{metalness:.6,roughness:.3}));
+for(const z of[-.085,.085]){tube([...fp(0),z],[...fp(.34),z],.026,fkb,'fork');tube([...fp(.34),z],[...fp(.8),z],.031,fk,'fork');tube([...fp(.8),z],[...fp(1),z],.029,fkb,'fork');box(.05,.06,.04,[...fp(.03),z],own('fork',blue),'fork',FA);box(.045,.05,.05,[...fp(.35),z],own('fork',blue),'fork',FA)}
+box(.075,.04,.25,[...fp(.78),0],own('fork',M(0x2b2f35,{metalness:.8,roughness:.3})),'fork',FA);box(.075,.04,.25,[...fp(.97),0],own('fork',M(0x2b2f35,{metalness:.8,roughness:.3})),'fork',FA);
+/* handlebar */
+const bm=own('bars',blk);tube([.31,1.03,-.03],[.30,1.1,-.03],.015,bm,'bars');tube([.31,1.03,.03],[.30,1.1,.03],.015,bm,'bars');
+tube([.29,1.115,-.38],[.29,1.115,.38],.014,bm,'bars');box(.04,.03,.1,[.30,1.125,0],bm,'bars');
+for(const z of[-.37,.37])tube([.29,1.115,z*.84],[.29,1.115,z],.021,own('bars',M(0x333a42,{roughness:.9})),'bars');
+for(const z of[-1,1])tube([.31,1.12,z*.27],[.37,1.1,z*.34],.006,bm,'bars');
+/* frame: white side plates with window */
+const FO=[[.33,1.03],[.26,1.045],[-.08,.905],[-.19,.86],[-.23,.7],[-.2,.45],[-.12,.36],[.04,.34],[.12,.38],[.2,.55],[.3,.82],[.37,.93]];
+const FH=[[.27,.955],[-.07,.84],[-.15,.8],[-.155,.5],[.02,.42],[.12,.5],[.25,.8]];
+for(const z of[-.075,.075])plate(FO,FH,.02,frM,z);
+for(const q of[[.1,.37],[-.12,.37],[-.2,.8],[.3,.99]])tube([...q,-.075],[...q,.075],.02,frM);
+tube([.36,.9,0],[.31,1.03,0],.042,frM);
+for(let i=0;i<6;i++)box(.012,.16,.13,[.27-i*.022,.74-i*.042,0],own('controller',M(0x15181c,{metalness:.6})),'controller',-.45);
+/* battery + cap + graphics */
+const batM=own('battery',M(0x1a1d22,{metalness:.4}));
+ext([[.25,.935],[-.06,.83],[-.14,.79],[-.14,.51],[.03,.44],[.12,.51],[.23,.79]],.13,batM,0,'battery',.004);
+box(.24,.055,.15,[.0,.955,0],own('battery',M(0x22262c,{metalness:.3})),'battery',-.32);
+box(.09,.012,.06,[.0,.985,0],own('battery',M(0x9aa4ad)),'battery',-.32);
+for(const z of[-.068,.068]){const zz=z+Math.sign(z)*.004;
+box(.024,.26,.004,[-.04,.66,zz],own('battery',M(0x7fc4ff)),'battery',-.35);box(.04,.24,.004,[.03,.68,zz],own('battery',M(0xe03a2f)),'battery',-.35);box(.02,.2,.004,[.1,.7,zz],own('battery',M(0xffffff)),'battery',-.35);box(.03,.16,.004,[-.1,.64,zz],own('battery',M(0x2f7fd6)),'battery',-.35)}
+/* seat ending above the rear axle, sharp tail */
+ext([[-.02,.915],[-.02,.955],[-.25,.965],[-.45,.972],[-.62,.985],[-.71,1.0],[-.69,.968],[-.45,.935],[-.2,.905]],.15,M(0x121417,{roughness:.9}),0,null,.012,.02);
+for(const z of[-.07,.07])ext([[-.19,.88],[-.52,.935],[-.46,.84],[-.28,.78],[-.21,.78]],.012,pblk,z,null,.004);
+for(const z of[-.055,.055]){tube([-.21,.79,z],[-.6,.95,z],.015,frM);tube([-.22,.62,z],[-.46,.91,z],.012,frM)}
+/* long flat front fender, high */
+const ffm=ext([[-.25,-.012],[0,.014],[.22,.0],[.36,-.04],[.37,-.02],[.2,.026],[0,.036],[-.25,.012]],.13,pblk,0,null,.005,.015);
+ffm.position.set(.43,.835,0);ffm.rotation.z=-.06;
+/* number plate + headlight */
+const plg=new T.Group();plg.position.set(.36,.95,0);plg.rotation.z=FA;sc.add(plg);
+const pl=new T.Mesh((()=>{const sh=rpath(new T.Shape(),[[-.1,-.13],[.1,-.13],[.11,.08],[0,.13],[-.11,.08]],.025);const g=new T.ExtrudeGeometry(sh,{depth:.02,curveSegments:10,bevelSize:.005,bevelThickness:.005,bevelSegments:3});g.translate(0,0,-.01);return g})(),pblk);pl.rotation.y=Math.PI/2;pl.castShadow=true;plg.add(pl);
+const hlg=new T.Mesh(new T.CylinderGeometry(.04,.04,.02,32),M(0xffffff,{emissive:0xfff1c0,emissiveIntensity:.9}));hlg.rotation.z=Math.PI/2;hlg.position.set(.017,.02,0);plg.add(hlg);
+/* motor */
+const mt=new T.Mesh(new T.CylinderGeometry(.1,.1,.17,40),own('motor',M(0x23272d,{metalness:.6,roughness:.35})));mt.rotation.x=Math.PI/2;mt.position.set(-.03,.44,0);add(mt,'motor');
+cyl(.065,.18,[-.03,.44,0],own('motor',M(0x111316)),'motor');
+for(const z of[-1,1])for(let i=0;i<3;i++){const a=i/3*Math.PI*2+.5;box(.022,.022,.012,[-.03+Math.cos(a)*.078,.44+Math.sin(a)*.078,z*.092],own('motor',M(0xff5a1f)),'motor')}
+/* belt (left), jackshaft, gold chain (right) */
+const blt=M(0x1d2127,{roughness:.9});
+cyl(.035,.03,[-.03,.44,-.105],silver);cyl(.07,.03,[-.17,.47,-.105],silver);
+tube([-.03,.475,-.105],[-.17,.54,-.105],.007,blt);tube([-.03,.405,-.105],[-.17,.40,-.105],.007,blt);
+cyl(.045,.012,[-.17,.47,.105],silver);
+cyl(.12,.008,[RX,AY,.1],silver);
+for(let i=0;i<6;i++){const a=i/6*Math.PI*2;const h=new T.Mesh(new T.CylinderGeometry(.022,.022,.012,16),M(0x2b2f35));h.rotation.x=Math.PI/2;h.position.set(RX+Math.cos(a)*.065,AY+Math.sin(a)*.065,.1);add(h)}
+tube([-.17,.515,.105],[RX,AY+.12,.105],.007,goldC);tube([-.17,.425,.105],[RX,AY-.12,.105],.007,goldC);
+/* white swingarm + black hugger */
+for(const z of[-.075,.075]){const d=[RX-(-.17),AY-.45];const sa=new T.Mesh(new T.BoxGeometry(Math.hypot(...d),.07,.032),frM);sa.position.set((-.17+RX)/2,(.45+AY)/2,z);sa.rotation.z=Math.atan2(d[1],d[0])+Math.PI;add(sa)}
+cyl(.032,.19,[-.17,.45,0],frM);
+const hug=new T.Mesh(new T.TorusGeometry(.35,.016,10,40,1.1),pblk);hug.position.set(RX,AY,0);hug.rotation.z=.8;hug.scale.set(1,1,4.2);add(hug);
+/* rear shock */
+const shk=own('shock',M(0x2b2f35,{metalness:.8,roughness:.3}));const shb=own('shock',M(0x2b333c,{metalness:.6}));
+tube([-.2,.84,0],[-.26,.55,0],.02,shb,'shock');cyl(.035,.05,[-.24,.64,.05],own('shock',blue),'shock');
+for(let i=0;i<10;i++){const t=i/9,y=.6+t*.18,x=-.252+t*.037;const r=new T.Mesh(new T.TorusGeometry(.034,.007,8,24),shk);r.position.set(x,y,0);r.rotation.x=Math.PI/2;r.rotation.y=.2;add(r,'shock')}
+/* controller under seat */
+box(.15,.08,.1,[-.34,.8,0],own('controller',M(0x222831,{metalness:.5})),'controller',.35);
+/* pegs, skid plate, kickstand */
+for(const z of[-1,1]){box(.1,.025,.11,[-.06,.34,z*.16],silver,null);box(.05,.06,.03,[-.06,.37,z*.09],silver,null)}
+box(.24,.02,.15,[.0,.32,0],M(0x2b2f35,{metalness:.6}),null,.15);
+const chainM=goldC;
+function paint(c){plast=c;panels.forEach(m=>m.color.set(c).convertSRGBToLinear());sws()}
+mats.battery&&paint(plast);
+function hl(){for(const k in mats)for(const m of mats[k]){m.emissive=new T.Color(k===pick?0xff5a1f:0);m.emissiveIntensity=k===pick?.25:0}}
+hl();
+const views={side:[0,.68,-3.2],front:[3.2,.9,0],top:[.01,3.6,0],free:[2.3,1.4,2.4]};
+cam.position.set(...views.free);ctl.setFrom();
+el('tools').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+if(b.dataset.v){cam.position.set(...views[b.dataset.v]);ctl.target.set(-.1,.62,0);ctl.setFrom();ctl.autoRotate=false;el('spin').setAttribute('aria-pressed',false)}
+if(b.id==='spin'){ctl.autoRotate=!ctl.autoRotate;b.setAttribute('aria-pressed',ctl.autoRotate)}
+if(b.id==='roll'){b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true')}});
+el('sws').addEventListener('click',e=>{const b=e.target.closest('.sw');if(b)paint(b.dataset.c)});
+el('prt').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;pick=b.dataset.p;texts();hl()});
+const ray=new T.Raycaster(),mv=new T.Vector2();let down=null;
+cv.addEventListener('pointerdown',e=>down=[e.clientX,e.clientY]);
+cv.addEventListener('pointerup',e=>{if(!down||Math.hypot(e.clientX-down[0],e.clientY-down[1])>6)return;const r=cv.getBoundingClientRect();mv.set((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1);ray.setFromCamera(mv,cam);const h=ray.intersectObjects(sc.children,true).find(i=>typeof i.object.userData.p==='string');if(h){pick=h.object.userData.p;texts();hl();ctl.autoRotate=false;el('spin').setAttribute('aria-pressed',false)}});
+function size(){const w=stage.clientWidth,h=stage.clientHeight;R.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix()}
+const ro=new ResizeObserver(size);ro.observe(stage);size();
+let vis=true;const io=new IntersectionObserver(es=>{vis=es[0].isIntersecting});io.observe(stage);
+const clk=new T.Clock();
+(function loop(){requestAnimationFrame(loop);const dt=clk.getDelta();if(!vis)return;
+if(el('roll').getAttribute('aria-pressed')==='true')wheels.forEach(w=>w.rotation.z-=dt*6);
+ctl.update();R.render(sc,cam)})();
+}}
+}
+</script>
+</body>
+</html>
